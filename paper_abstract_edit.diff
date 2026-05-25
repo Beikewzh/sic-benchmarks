@@ -1,0 +1,23 @@
+Pre-written edit for SIC-paper/sections/abstract.tex
+====================================================
+
+After Step 5 of PUSH_STEPS.md, replace <ANON_URL> below with the URL the
+4open.science anonymizer issues you (something like
+https://anonymous.4open.science/r/SIC-Benchmarks-XXXX/), then apply this diff.
+
+--- a/sections/abstract.tex
++++ b/sections/abstract.tex
+@@
+-To support future research, we release our benchmarks for evaluating
+-clinician-anchored parent simulators in pediatric serious illness communication.\footnote{Anonymized benchmarks:
+-\url{https://anonymous.4open.science/r/SIC-Agents}.}
++To support future research, we release our benchmarks for evaluating
++clinician-anchored parent simulators in pediatric serious illness communication.\footnote{Anonymized benchmarks (\textsc{PitfallBench} and \textsc{DialogueBench}):
++\url{<ANON_URL>}.}
+
+
+Alternative (single-line, no \textsc emphasis), if you prefer a tighter footnote:
+
+-\footnote{Anonymized benchmarks:
+-\url{https://anonymous.4open.science/r/SIC-Agents}.}
++\footnote{Anonymized benchmarks (PitfallBench and DialogueBench): \url{<ANON_URL>}.}
